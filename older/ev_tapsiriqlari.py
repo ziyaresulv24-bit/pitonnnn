@@ -170,7 +170,6 @@
 # me_stats_int = [int(i) for i in me_stats]
 # villian_stats_int = [int(vi) for vi in villian_stats]
 
-
 # damage_me = me_stats_int[1] - villian_stats_int[2] 
 
 # damage_vi = villian_stats_int[1] - me_stats_int[2]
@@ -224,14 +223,13 @@ for i in range(1,n+1):
 
 """
 
-"""
+
 #2
-for i in range (0,21,2):
-    if i==0:
-        continue
-    print(i,end =" ")
-bele daha qeseydi continue nece istfade olunur oyresmek isteyirem 
-"""
+# for i in range (0,21,2):
+    
+#     print(i,end =" ")
+
+
 
 '''
 #3
@@ -316,7 +314,7 @@ for i in range(1,n):
 # n = 30
 # l = []
 
-# for i in range(2, n + 1):
+# for i in range(2, n+ 1):
 #     for j in range(2, i):
 #         if i % j == 0:
 #             break
@@ -328,11 +326,15 @@ for i in range(1,n):
 
 
 # n=5
+# liste=[]
+# liste.append(1)
+# liste.append(1)
+
 # for i in range(n):
-#     s = i +1 
-#     c=s+i
-#     print(c,end=" ")
-# tek yazdim hec yere baxmadim valllah 
+#     sum=liste[-1]+ liste[-2]
+#     liste.append(sum)
+# print(liste)
+# # tek yazdim hec yere baxmadim valllah 
 
 
 # n= int(input("N ededini daxil edin: "))
@@ -352,48 +354,130 @@ for i in range(1,n):
 # for i in range(1,n+1):
 #     sum=0
 #     s = list(map(int, str(i)))
+    
 #     for j in s:
 #         sum += j**len(s)
 #     if sum == i:
 #         print(i)
 
-# n= int(input("N ededini daxil edin: "))
-#________________________________________________________________________
-# while n!=1: 
-#     if n%2==0: 
-#         print(n, end=" ")
-#     else: 
-#         n=3*n+1
-#         print(n, end=" ")
-#     n-=1
-#sehfdiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii
-#___________________________________________________________________________________
 
-# n= input("n ededini daxil edin: ").split(" ")
+# n= list(map(int,input("n ededini daxil edin: ").split(" ")))
 # h= int(input("hedef reqemi yazin: "))
 
 # for sol in(n[::1]):
-#     print(sol)
 #     if h==sol:
 #         s=sol
 #         break
 
-
 # for sag in (n[::-1]):
-#     print(sag)
 #     if h == sag:
 #         p=sag
 #         break
 
 # if sag> sol:
 #     print(f"{n}soldadir")
-# elif sol>sag:
+# if sol>sag:
 #     print(f"{n} sagdadir")
+# if sol == sag :
+#     print(f"{h}ededi tam oratadadir")
 
+#______________________________________________________________________________
+#zip1,2,4
+adlar=["Ziya","Eli","Hesen","Mehemmed"]
+soyadlar=["Resulov","Mamedov","Hesenov","Memmedov"]
+ballar=[60,70,80,90]
+# print(list(zip(adlar,ballar)))
+# print(tuple(zip(adlar,soyadlar,ballar)))
+# print(dict(zip(adlar,ballar)))
+#zip3
+# point1=[55,98,83,213,23,54]
+# point2=[65,75,12,435,23,66]
+# for i,j in zip(point1,point2):
+#     if i>j:
+#         print(f"{i} > {j}")
+#     elif j>i:
+#         print(f"{j} > {i}")
+#     elif i==j:
+#         print(f"{j} == {i}")
+#5
+# point1=[55,98,83,213,23,54]
+# point2=[65,75,12,435,23,66]
+# for i,j in zip(point1,point2):
+#     if i>60 and j>60:
+#         print(f"{i} ve {j}")
+#     elif j>60:
+#         print(f"sadece {j}")
+#     elif i>60:
+#         print(f"sadece{i}")
+#_________________________________________________________________________________________________
 
+# 1
+# point1=[55,98,83,213,23,54]
+# netice= list(map(lambda x: x**2, point1))
+# print(netice)
 
-# orta = p+s //2
+#2
+# i= input("eded daxil edin: ").split()
+# s= list(map(int, i))
+# print(s)
 
-# if h == orta:
-#     print(f"{h}ededi tam oratadadir, indeks")
+#3
+# point1=[55,98,83,213,23,54]
+# sum=list(map(lambda x: x+5, point1))
+# print(sum)
+#3 for ile
+# input= list(map(int, input("eded daxil edin: ").split()))
+# for i in input:
+#     print(f"{i+5}")
+
+#4
+adlar=["Ziya","Eli","Hesen","Mehemmed"]
+sum=list(map(len,adlar))
+print(sum)
+
+#5
+# point1=[-55,-98,-83,213,23,54]
+# sum=list(map(abs,point1))
+# print(sum)
+#_______________________________________________________________________________________
+#1
+# adlar=["Ziya","Eli","Hesen","Mehemmed"]
+# print(list(enumerate(adlar)))
+
+#2
+# adlar=["Ziya","Eli","Hesen","Mehemmed"]
+# hedef=input("hedefi secin Ziya,Eli,Hesen,Mehemmed:")
+# for i,j in enumerate(adlar):
+#     s=j.lower()
+#     if s==hedef:
+#         print(i)
+
+#3
+# adlar=["Ziya","Eli","Hesen","Mehemmed"]
+# for i,j in enumerate(adlar, start=1):
+#     print(i,j)
+
+#4
+# adlar=["Ziya","Eli","Hesen","Mehemmed"]
+# for i,j in enumerate(adlar, start=1):
+#     if i%2==0:
+#         print(i,j)
+#5
+# adlar=["Ziya","Eli","Hesen","Mehemmed"]
+# print(dict(enumerate(adlar)))
+#________________________________________________________________________________________
+#1
+# sum=lambda a,b: a+b
+# print(sum(3,5))
+#2
+# point1=[55,98,83,213,23,54]
+# netice= list(map(lambda x: x**2, point1))
+# print(netice)
+#3
+# point1=[55,98,-83,-213,23,-54]
+# print(list(filter(lambda x: x>0, point1)))
+#4
+# adlar=["Ziya","Eli","Hesen","Mehemmed"]
+# s= list(map(lambda x: len(x), adlar))
+# print(s)
 

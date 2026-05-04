@@ -80,6 +80,52 @@
 #     print(s)
 
 
+# f=(input("asdajdhas ").split())
+# print(f)
+
+# n=list(map(int,input("eded daxil edin: ").split()))
+# inte=n[0]
+# if inte>100 or inte<0:
+#     print("gosterilen araligda deyil")
+# else:
+#     for i in range(1,inte+1):
+#         s=(i-1)*4
+#         print(s*" ",i)
+
+
+
+# n= int(input("eded daxil edin: "))
+
+# for i in range(1,11):
+#     print(f"{n} x {i}={n*i}")
+
+# n=[5,10,24,-2,-60,-24]
+# s=0
+# for i in n:
+#     if i<=0:
+#         continue
+#     else:
+#         s+=i
+# print(s)
+
+
+# l=[4,8,9,10,15,29,35]
+# s=int(input("hedefi secin: "))
+# t=s in l
+# if t== False:
+#     print("eded tapilmadi")
+
+
+# # n=[5,10,24,-2,-60,-24]
+# n= list(map(int,input("ededleri daxil edin: ").split()))
+# s=[]
+# for i in n:
+#     if i>0:
+#         s.append(i)
+#     else:
+#         continue
+
+# print(len(s))
 
 
 
@@ -93,21 +139,60 @@
 
 
 
+# f=input("istiqamet daxil edin: ")
+# s=input("istiqamet daxil edin: ")
+# se=input("istiqamet daxil edin: ")
+# fo=input("istiqamet daxil edin: ")
+# fi=input("istiqamet daxil edin: ")
+# x,y=0,0
+# # s=x+1
+# # c=x-1
+# # sh=y+1
+# # q=y-1
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+# match f:
+#     case "s" :
+#         x+=1
+#     case "c":
+#         x-=1
+#     case "sh":
+#         y+=1
+#     case "q":
+#         y-=1
+# match s:
+#     case "s" :
+#         x+=1
+#     case "c":
+#         x-=1
+#     case "sh":
+#         y+=1
+#     case "q":
+#         y-=1
+# match se:
+#     case "s" :
+#         x+=1
+#     case "c":
+#         x-=1
+#     case "sh":
+#         y+=1
+#     case "q":
+#         y-=1
+# match fo:
+#     case "s" :
+#         x+=1
+#     case "c":
+#         x-=1
+#     case "sh":
+#         y+=1
+#     case "q":
+#         y-=1
+# match fi:
+#     case "s" :
+#         x+=1
+#     case "c":
+#         x-=1
+#     case "sh":
+#         y+=1
+#     case "q":
+#         y-=1
+print("men alma\'ni cox severem",'men almani\"ni cox severem',"'alma\"ni cox severem'")
