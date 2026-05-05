@@ -228,4 +228,95 @@
 #________________________________________________________________________________________________
 
 
+# # tapsiriq 16
+# quvve=int(input("quvvenizi 0-100 araliginda qeyd edin: "))
+# suret=int(input("suretinizi 0-100 araliginda qeyd edin: "))
+# sehr=int(input("sehrinizi 0-100 araliginda qeyd edin: "))
 
+# if quvve==suret and quvve==sehr and suret==sehr:
+#     print(f"sen kahinsin fuat abi, bunlar ise senin statlardir:\n quvve: {quvve}\nsuret: {suret}\nsehr: {sehr}")
+# else:
+#     if quvve>suret>sehr:
+#         print(f"sen dovuscusen, bunlar ise senin statlardir:\n quvve: {quvve}\nsuret: {suret}\nsehr: {sehr}")
+#     elif suret>sehr>quvve  :
+#         print(f"sen citamisin oglem,bunlar ise senin statlardir:\n quvve: {quvve}\nsuret: {suret}\nsehr: {sehr}")
+#     elif sehr>suret>quvve:
+#         print(f"sen buyucusen, bunlar ise senin statlardir:\n quvve: {quvve}\nsuret: {suret}\nsehr: {sehr}")
+# #yuxarida ki sualin sertlerini qarsilayir amma tek problem odur ki 2si eyni 1i ferqli olanda ne olaacg onu qeyd etmeymi sualda istemiyib
+
+
+#tapsiriq 17
+# istifade= int(input("Aylıq istəhlak (kVt-saat): "))
+# nov=input("abuneci novunu daxiledin ev/senaye/ticaret: ").lower()
+# total=0
+# match nov:
+#     case "ev":
+#         if istifade<200:
+#             total+=(istifade*0.08)
+#         else:
+#             total+= (istifade-200)*0.12+16
+#     case "ticaret":
+#         total += istifade*0.15
+#     case "senaye":
+#         total+=(istifade*0.10)+100
+# print(total)
+#umud elirem ki riyaziyyat terefin duz basa dusmusem 
+
+
+# tapsiriq 18
+#suallari tam basa dusmurem amma umud edirem duzgun basa dusmusem
+
+
+# qiymet=int(input("biletin qiymetini daxil edin: "))
+# yas=int(input("yasinizi daxil edin:"))
+# vaxt=(input("seher/gunduz/axsam/gece, hansi saatda olacaqini secin: "))
+# say=int(input("son olaraq biletlerin sayini daxil edin: "))
+# endirim1=30
+# endirim2=50
+# faiz1=qiymet*(endirim1/100)
+# faiz2=qiymet*(endirim2/100)
+# total=0
+# match vaxt:
+#     case "seher":
+#         if yas>=65 :
+#             total+=qiymet-faiz1
+#             print(f"esas qiymet: {qiymet} \nendirim: {faiz1} \nbir bilet ucun umumi qiymet{total} \numumi qiymet: {total*say}")
+#         elif yas<12:
+#             total+=qiymet-faiz2
+#             print(f"esas qiymet: {qiymet} \nendirim: {faiz2} \nbir bilet ucun umumi qiymet{total} \numumi qiymet: {total*say}")
+#         else:
+#             total+=qiymet*say
+#             print(f"esas qiymet: {qiymet}\nendirim: 0\nbir bilet ucun qiymet: {qiymet}\numumi qiymet: {total}")
+#     case "gunduz":
+#         if yas>=65 :
+#             total+=qiymet-faiz1
+#             print(f"esas qiymet: {qiymet} \nendirim: {faiz1} \nbir bilet ucun umumi qiymet{total} \numumi qiymet: {total*say}")
+#         elif yas<12:
+#             total+=qiymet-faiz2
+#             print(f"esas qiymet: {qiymet} \nendirim: {faiz2} \nbir bilet ucun umumi qiymet{total} \numumi qiymet: {total*say}")
+#         else:
+#             total+=qiymet*say
+#             print(f"esas qiymet: {qiymet}\nendirim: 0\nbir bilet ucun qiymet: {qiymet}\numumi qiymet: {total}")
+#     case "axsam":
+#         if yas>=65 :
+#             total+=qiymet-faiz1
+#             print(f"esas qiymet: {qiymet} \nendirim: {faiz1} \nbir bilet ucun umumi qiymet{total} \numumi qiymet: {total*say}")
+#         elif yas<12:
+#             total+=qiymet-faiz2
+#             print(f"esas qiymet: {qiymet} \nendirim: {faiz2} \nbir bilet ucun umumi qiymet{total} \numumi qiymet: {total*say}")
+#         else:
+#             total+=qiymet*say
+#             print(f"esas qiymet: {qiymet}\nendirim: 0\nbir bilet ucun qiymet: {qiymet}\numumi qiymet: {total}")
+#     case "gece":
+#         if yas>=65 :
+#             total+=qiymet-faiz1
+#             print(f"esas qiymet: {qiymet} \nendirim: {faiz1} \nbir bilet ucun umumi qiymet{total} \numumi qiymet: {total*say}")
+#         elif yas<12:
+#             total+=qiymet-faiz2
+#             print(f"esas qiymet: {qiymet} \nendirim: {faiz2} \nbir bilet ucun umumi qiymet{total} \numumi qiymet: {total*say}")
+#         else:
+#             total+=qiymet*say
+#             print(f"esas qiymet: {qiymet}\nendirim: 0\nbir bilet ucun qiymet: {qiymet}\numumi qiymet: {total}")
+
+# tapsiriq 19
+# bu kodu aie yazdirdim cunki case temasin daha yaxsi ve qisa basa dusmek istyirem yoxsa yuxardaki kod kimi yaza bilerdim
