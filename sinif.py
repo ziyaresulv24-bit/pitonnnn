@@ -195,4 +195,6 @@
 #         y+=1
 #     case "q":
 #         y-=1
-print("men alma\'ni cox severem",'men almani\"ni cox severem',"'alma\"ni cox severem'")
+
+
+
