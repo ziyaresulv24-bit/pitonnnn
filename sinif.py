@@ -197,4 +197,46 @@
 #         y-=1
 
 
+# matris=[
+#     [1,2,3],
+#     [4,5,6],
+#     [7,8,9],
+# ]
+# uzunlug=(len(matris))
+# for i in matris:
+#     print(sum(i))
+
+#     # for j in i:
+#     #     print(j)
+
+
+# deyer=False
+# print("sa")
+# while True:
+#     istif=input("salam sozunu yaz aee: ")
+#     if istif == "salam":
+#         print("sa")
+#         deyer=True
+#     else:
+#         deyer=False
+#     if deyer == True:
+#         print("bitdi")
+#         break
+
+
+
+
+import random
+s=[1,0]
+bir=0
+sifir=0
+for i in range(10):
+    t=random.choice(s)
+    if t==0:
+        sifir+=1
+    elif t==1:
+        bir+=1
+
+print(f"birlerin dusme sayi: {bir}\nsifirlarin dusme sayi: {sifir}")
+
 
