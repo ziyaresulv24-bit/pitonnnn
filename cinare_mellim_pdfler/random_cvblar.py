@@ -42,7 +42,7 @@ import random
 #     if value==eded:
 #         print(f"tebrikler eded {eded} idi")
 #     elif i==4:
-#         print("meglug oldunuz, eded: ",eded,"idi")
+#         print("meglub oldunuz, eded: ",eded,"idi")
 #     else:
 #         if value> eded:
 #             print("daha asagi")

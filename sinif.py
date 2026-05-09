@@ -226,17 +226,35 @@
 
 
 
-import random
-s=[1,0]
-bir=0
-sifir=0
-for i in range(10):
-    t=random.choice(s)
-    if t==0:
-        sifir+=1
-    elif t==1:
-        bir+=1
+# import random
+# s=[1,0]
+# bir=0
+# sifir=0
+# for i in range(10):
+#     t=random.choice(s)
+#     if t==0:
+#         sifir+=1
+#     elif t==1:
+#         bir+=1
 
-print(f"birlerin dusme sayi: {bir}\nsifirlarin dusme sayi: {sifir}")
+# print(f"birlerin dusme sayi: {bir}\nsifirlarin dusme sayi: {sifir}")
 
+
+# siyahi=["alma","armud","nar"]
+# say=len(siyahi)
+# i=0
+# while say>i:
+#     print(siyahi[i])
+#     i+=1
+
+adlar=[]
+say=int(input("nece adam adi daxil edeceynizin sayini daxil edn:"))
+for i in range(say):
+    ad=input("adlari tek tek daxil edin: ")
+    # ad=ad.capitalize()
+    s=ad.sort()
+    
+    adlar.append(s)
+for j in enumerate(adlar,start=1):
+    print(j)
 

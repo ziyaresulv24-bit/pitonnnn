@@ -212,20 +212,20 @@
 
 # orta tapsiriq 5
 
-# def tek_eded(x):
-#     if x % 2 !=0:
+def tek_eded(z):
+    #if z % 2 !=0:
 
-#         return x 
-# def boyuk(x):
-#     return x>10
+    return z % 2 != 0
+def boyuk(t):
+    return t>10
 
-# def apply_filter(x,y):
-#     for i in y:
-#         if tek_eded(i) and boyuk(i):
-#             print(i)
+def apply_filter(x,y):
+    for i in y:
+        if x(i):
+            print(i)
         
 
-# ededler=list(range(1,20))
-# apply_filter(boyuk,ededler)
+ededler=list(range(1,20))
+apply_filter(tek_eded,ededler)
     # valllllllllllllllllllaha ozum yazdimm tek tek deneme yanimaynan 
 
