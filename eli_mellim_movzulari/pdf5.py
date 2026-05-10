@@ -105,7 +105,6 @@
 # for i in range(len(num)):
 #     print(f"{i+1}.{num[i]}")
 
-
 # ev tapsiriqi 2
 
 # numbers=[]

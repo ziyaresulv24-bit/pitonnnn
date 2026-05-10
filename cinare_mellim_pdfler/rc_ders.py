@@ -151,22 +151,22 @@
 #yuxarda yazdigimi devam etdire bilerdim amma netice duz olmayacaq funksiya lazimdi adi yadimda deyil oyrenib yazacam 
 
 # tapsiriq 13
-gunduz=0.80
-gece=1.20
-qiymey=0
-yol=int(input("numune: 12/ numuneye esasen gedilen yolu daxil edin: "))
-zaman=input("gece yoxsa gunduz oldugunu qeyd edin: ").lower()
-yuk=input("numune: he/yox, numuneye esasen yukun olub olmadigni qeyd edin: ").lower()
+# gunduz=0.80
+# gece=1.20
+# qiymey=0
+# yol=int(input("numune: 12/ numuneye esasen gedilen yolu daxil edin: "))
+# zaman=input("gece yoxsa gunduz oldugunu qeyd edin: ").lower()
+# yuk=input("numune: he/yox, numuneye esasen yukun olub olmadigni qeyd edin: ").lower()
 
-if zaman=="gunduz" :
-    qiymet = yol*gunduz
-elif zaman=="gece":
-    qiymet=yol*gece
-if yuk=="he":
-    qiymet*=1.30
-if yol<2:
-    qiymet=5
-print(qiymet)
+# if zaman=="gunduz" :
+#     qiymet = yol*gunduz
+# elif zaman=="gece":
+#     qiymet=yol*gece
+# if yuk=="he":
+#     qiymet*=1.30
+# if yol<2:
+#     qiymet=5
+# print(qiymet)
 
 
 
